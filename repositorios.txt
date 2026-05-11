@@ -1,0 +1,9 @@
+Repo Principal: [https://github.com/Zorrochile15/MediFlow-read] (Contiene la documentación y ZIP general).
+
+Repo Frontend: [https://github.com/Zorrochile15/Mediflow-Front] (Dashboard React/NPM para el portal).
+
+Repo BFF: [https://github.com/Zorrochile15/MediFlow-Back] (Orquestador Java Spring Boot).
+
+Repo MS-HCE: [https://github.com/Zorrochile15/MediFlow-Micro1] (Microservicio de historial clínico).
+
+Repo MS-Labs: [https://github.com/Zorrochile15/MediFlow-Micro2] (Microservicio de laboratorios).
